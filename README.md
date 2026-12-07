@@ -122,6 +122,7 @@ void loop() {
 }
 ```
 ## OUPUT
-![Uploading 564574941-f06d242d-a971-4533-be55-2db616480d52.png…]()
+<img width="753" height="430" alt="564574941-f06d242d-a971-4533-be55-2db616480d52" src="https://github.com/user-attachments/assets/b1957831-6487-4c7c-abe2-efd466cc05b6" />
+
 ## Result:
 The quality of air is measured using Gas Sensor MQ-2 with Arduino UNO Board/ESP-32 using Tinker CAD Verified Successfully.
