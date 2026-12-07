@@ -29,7 +29,6 @@ The board is programmable using the Arduino IDE (Integrated Development Environm
 6.	Gas Sensor: Search for the TMP36 sensor in the components panel and drag it into the workspace.
 	
 7.	Breadboard: Drag a small breadboard to the workspace to help with wiring connections.
-  
 8.	Resistor (Optional): A resistor may not be necessary for this simple setup, but you can include it for more accurate readings.
   
 9.	Wires: Use wires to connect the components.
@@ -37,9 +36,7 @@ The board is programmable using the Arduino IDE (Integrated Development Environm
 •	MQ-2 Pins:
 
 o	VCC: Connect this pin to the Arduino 5V pin.
-
 o	GND: Connect this pin to the Arduino GND pin.
-
 o	Analog Output (A0): Connect this pin to an analog input pin on the Arduino (e.g., A0).
 
 o	Digital Output (D0): (Optional) Connect this pin to a digital input pin on the Arduino if you want to use the sensor’s digital threshold output.
@@ -126,6 +123,5 @@ void loop() {
 ```
 ## OUPUT
 ![Uploading 564574941-f06d242d-a971-4533-be55-2db616480d52.png…]()
-
 ## Result:
 The quality of air is measured using Gas Sensor MQ-2 with Arduino UNO Board/ESP-32 using Tinker CAD Verified Successfully.
